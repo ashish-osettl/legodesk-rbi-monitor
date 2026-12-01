@@ -1,14 +1,14 @@
 
 ============================================================
-RBI Monitor v2 — 30 Nov 2026 12:48 UTC
+RBI Monitor v2 — 01 Dec 2026 20:16 UTC
 ============================================================
 
 Fetching Google News RSS feeds...
-  ✅ Google News: RBI circular notification lender NBFC ba: 2 items
-  ✅ Google News: RBI directions banking regulation 2025 2: 20 items
-  ✅ Google News: Reserve Bank India NPA recovery SARFAESI: 1 items
+  ✅ Google News: RBI circular notification lender NBFC ba: 4 items
+  ✅ Google News: RBI directions banking regulation 2025 2: 50 items
+  ✅ Google News: Reserve Bank India NPA recovery SARFAESI: 2 items
   ✅ Google News: RBI Fair Practices Code collections: 1 items
-  ✅ Google News: RBI NBFC directions penalty circular: 1 items
+  ✅ Google News: RBI NBFC directions penalty circular: 2 items
 
 Fetching aggregator RSS feeds...
   ⚠️  Taxmann — RBI Updates: syntax error: line 1, column 0
@@ -20,8 +20,8 @@ Fetching aggregator RSS feeds...
 Running Claude web search for RBI updates...
   ⚠️  Claude web search: HTTP Error 400: Bad Request
 
-Total items fetched: 102
-New lender-relevant items (deduplicated): 64
+Total items fetched: 136
+New lender-relevant items (deduplicated): 81
 
 Running AI analysis...
   ⚠️  AI analysis failed: HTTP Error 400: Bad Request
@@ -31,44 +31,66 @@ Sending notifications...
   ⚠️  Email failed: Connection unexpectedly closed
 
 Queuing Academy content...
-  📝 Queued: how-rbi-guidelines-shape-personal-loan-l
-  📝 Queued: manappuram-finance-faces-increased-rbi-r
-  📝 Queued: press-releases-reserve-bank-of-india
+  📝 Queued: rbi-allows-nbfcs-hfcs-aifis-to-borrow-le
+  📝 Queued: reserve-bank-of-india-call-notice-and-te
+  📝 Queued: rbi-issues-new-directions-for-call-notic
+  📝 Queued: rbi-opens-term-money-market-to-nbfcs-the
+  📝 Queued: south-indian-bank-shares-in-focus-after-
+  📝 Queued: rbi-s-new-on-tap-licensing-framework-for
+  📝 Queued: rbi-issues-2026-guidelines-for-on-tap-li
+  📝 Queued: rbi-introduces-on-tap-licensing-and-regu
   📝 Queued: rbi-commercial-banks-know-your-customer-
-  📝 Queued: rbi-approves-sbi-mf-to-acquire-up-to-9-9
-  📝 Queued: rbi-clears-sbi-mf-to-acquire-9-99-stake-
-  📝 Queued: bank-locker-safety-what-happens-if-your-
-  📝 Queued: rbi-issues-new-rules-for-banks-to-freeze
-  📝 Queued: rbi-orders-banks-to-alert-customers-befo
-  📝 Queued: rbi-new-atm-rules-2026-banks-must-alert-
-  📝 Queued: rbi-draft-directions-2026-propose-digita
+  📝 Queued: rbi-repeals-2025-urban-co-operative-bank
   📝 Queued: rbi-digital-payments-card-based-transact
-  📝 Queued: rbi-all-india-financial-institutions-sec
-  📝 Queued: rbi-issues-atm-and-pos-cash-withdrawal-d
+  📝 Queued: rbi-proposes-stop-switch-and-trusted-per
+  📝 Queued: rbi-money-mule-debit-hold-sop-draft-to-f
+  📝 Queued: comprehensive-analysis-of-the-rbi-s-2026
+  📝 Queued: comprehensive-regulatory-guide-to-the-rb
   📝 Queued: rbi-issues-white-label-atm-operators-dir
-  📝 Queued: rbi-issues-consolidated-directions-for-w
+  📝 Queued: bank-locker-safety-what-happens-if-your-
+  📝 Queued: rbi-s-2026-framework-for-urban-co-operat
+  📝 Queued: rbi-issues-new-rules-for-banks-to-freeze
+  📝 Queued: rbi-master-directions-do-not-restrict-tr
+  📝 Queued: calcutta-hc-sets-aside-bank-fraud-declar
+  📝 Queued: rbi-orders-banks-to-alert-customers-befo
+  📝 Queued: rbi-revises-atm-rules-covers-cooperative
+  📝 Queued: rbi-mandates-uniform-sop-for-urban-co-op
   📝 Queued: rbi-approves-sbi-mutual-fund-to-acquire-
+  📝 Queued: rbi-shifts-rbl-bank-and-emirates-nbd-mer
+  📝 Queued: supreme-court-directs-banks-to-release-f
+  📝 Queued: hdfc-bank-class-action-deadline-today-fi
+  📝 Queued: dcb-bank-rbi-approval-bandhan-mutual-fun
   📝 Queued: rbi-issues-new-rules-for-payment-banks-t
+  📝 Queued: rbi-notification-no-rbi-dpss-2026-27-477
   📝 Queued: rbi-atm-withdrawal-rule-2026-rs-10-000-c
-  📝 Queued: 42-houses-demolished-but-owners-must-sti
+  📝 Queued: rbi-approves-sbi-mf-to-acquire-up-to-9-9
+  📝 Queued: rbi-approves-sbi-mutual-fund-s-proposal-
+  📝 Queued: income-tax-notification-no-155-2026-new-
+  📝 Queued: rbi-revises-atm-rules-10-000-cap-per-tra
+  📝 Queued: union-protection-for-secured-creditors-o
   📝 Queued: recovery-harassment-and-borrower-rights-
-  📝 Queued: karnataka-high-court-directs-sbi-to-pay-
+  📝 Queued: fema-rbi-rbi-money-mule-debit-hold-sop-d
+  📝 Queued: fema-rbi-rbi-introduces-on-tap-licensing
+  📝 Queued: fema-rbi-calcutta-hc-sets-aside-bank-fra
+  📝 Queued: fema-rbi-rbi-issues-2026-guidelines-for-
+  📝 Queued: fema-rbi-rbi-repeals-2025-urban-co-opera
+  📝 Queued: fema-rbi-rbi-directs-authorised-persons-
+  📝 Queued: fema-rbi-reserve-bank-of-india-call-noti
+  📝 Queued: fema-rbi-rbi-cuts-daily-minimum-crr-main
+  📝 Queued: fema-rbi-rbi-issues-white-label-atm-oper
+  📝 Queued: fema-rbi-rbi-issues-atm-and-pos-cash-wit
+  📝 Queued: fema-rbi-rbi-digital-payments-card-based
+  📝 Queued: fema-rbi-callable-or-puttable-why-rbi-sh
   📝 Queued: fema-rbi-rbi-payment-banks-kyc-amendment
   📝 Queued: fema-rbi-rbi-urban-co-operative-banks-kn
   📝 Queued: fema-rbi-rbi-regional-rural-banks-kyc-se
   📝 Queued: fema-rbi-rbi-local-area-banks-know-your-
   📝 Queued: fema-rbi-rbi-small-finance-banks-kyc-sec
   📝 Queued: fema-rbi-rbi-commercial-banks-know-your-
-  📝 Queued: fema-rbi-rbi-cuts-daily-minimum-crr-main
-  📝 Queued: fema-rbi-rbi-issues-white-label-atm-oper
-  📝 Queued: fema-rbi-rbi-issues-atm-and-pos-cash-wit
-  📝 Queued: fema-rbi-rbi-digital-payments-card-based
-  📝 Queued: fema-rbi-callable-or-puttable-why-rbi-sh
   📝 Queued: fema-rbi-rbi-circular-on-81-unsc-isil-an
   📝 Queued: fema-rbi-rbi-draft-proposes-stop-switch-
   📝 Queued: fema-rbi-rbi-proposes-stop-switch-and-tr
   📝 Queued: fema-rbi-rbi-draft-directions-2026-propo
-  📝 Queued: fema-rbi-rbi-proposes-preventive-safegua
   📝 Queued: fema-rbi-pmla-bank-account-defreezing-u-
   📝 Queued: fema-rbi-pursuing-ibc-remedies-despite-b
   📝 Queued: fema-rbi-fema-penalty-reduced-for-lack-o
@@ -78,6 +100,7 @@ Queuing Academy content...
   📝 Queued: fema-rbi-rbi-non-banking-financial-compa
   📝 Queued: fema-rbi-reserve-bank-of-india-small-fin
   📝 Queued: fema-rbi-rbi-commercial-banks-securitisa
+  📝 Queued: fema-rbi-rbi-proposes-preventive-safegua
   📝 Queued: fema-rbi-rbi-snfa-r899-return-nbfc-prude
   📝 Queued: fema-rbi-bringing-uae-company-sale-proce
   📝 Queued: fema-rbi-faqs-on-rbi-as-banker-to-govern
@@ -89,14 +112,8 @@ Queuing Academy content...
   📝 Queued: fema-rbi-rbi-issues-2026-cyber-resilienc
   📝 Queued: fema-rbi-pmla-tribunal-upholds-74-81-lak
   📝 Queued: fema-rbi-former-director-gets-fema-pre-d
-  📝 Queued: fema-rbi-fema-rights-issue-violation-uph
-  📝 Queued: fema-rbi-rbi-draft-priority-sector-lendi
-  📝 Queued: fema-rbi-fera-penalty-appeals-maintainab
-  📝 Queued: fema-rbi-enforcement-directorate-cannot-
-  📝 Queued: fema-rbi-mortgage-rights-transfer-to-auc
-  📝 Queued: fema-rbi-cheque-bounce-delhi-hc-rejects-
 
 ============================================================
-Done. 64 new items processed.
+Done. 81 new items processed.
 ============================================================
 
