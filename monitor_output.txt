@@ -1,14 +1,14 @@
 
 ============================================================
-RBI Monitor v2 — 01 Dec 2026 20:16 UTC
+RBI Monitor v2 — 03 Dec 2026 01:26 UTC
 ============================================================
 
 Fetching Google News RSS feeds...
-  ✅ Google News: RBI circular notification lender NBFC ba: 4 items
-  ✅ Google News: RBI directions banking regulation 2025 2: 50 items
-  ✅ Google News: Reserve Bank India NPA recovery SARFAESI: 2 items
+  ✅ Google News: RBI circular notification lender NBFC ba: 5 items
+  ✅ Google News: RBI directions banking regulation 2025 2: 51 items
+  ✅ Google News: Reserve Bank India NPA recovery SARFAESI: 5 items
   ✅ Google News: RBI Fair Practices Code collections: 1 items
-  ✅ Google News: RBI NBFC directions penalty circular: 2 items
+  ✅ Google News: RBI NBFC directions penalty circular: 5 items
 
 Fetching aggregator RSS feeds...
   ⚠️  Taxmann — RBI Updates: syntax error: line 1, column 0
@@ -20,8 +20,8 @@ Fetching aggregator RSS feeds...
 Running Claude web search for RBI updates...
   ⚠️  Claude web search: HTTP Error 400: Bad Request
 
-Total items fetched: 136
-New lender-relevant items (deduplicated): 81
+Total items fetched: 144
+New lender-relevant items (deduplicated): 89
 
 Running AI analysis...
   ⚠️  AI analysis failed: HTTP Error 400: Bad Request
@@ -34,41 +34,49 @@ Queuing Academy content...
   📝 Queued: rbi-allows-nbfcs-hfcs-aifis-to-borrow-le
   📝 Queued: reserve-bank-of-india-call-notice-and-te
   📝 Queued: rbi-issues-new-directions-for-call-notic
+  📝 Queued: rbi-allows-companies-to-lend-in-term-mon
   📝 Queued: rbi-opens-term-money-market-to-nbfcs-the
-  📝 Queued: south-indian-bank-shares-in-focus-after-
-  📝 Queued: rbi-s-new-on-tap-licensing-framework-for
   📝 Queued: rbi-issues-2026-guidelines-for-on-tap-li
+  📝 Queued: penalty-on-ubi-rs95-lakh-boi-rs58-lakh-c
+  📝 Queued: rbi-s-new-on-tap-licensing-framework-for
+  📝 Queued: comprehensive-analysis-of-the-rbi-s-2026
   📝 Queued: rbi-introduces-on-tap-licensing-and-regu
   📝 Queued: rbi-commercial-banks-know-your-customer-
   📝 Queued: rbi-repeals-2025-urban-co-operative-bank
-  📝 Queued: rbi-digital-payments-card-based-transact
   📝 Queued: rbi-proposes-stop-switch-and-trusted-per
   📝 Queued: rbi-money-mule-debit-hold-sop-draft-to-f
-  📝 Queued: comprehensive-analysis-of-the-rbi-s-2026
   📝 Queued: comprehensive-regulatory-guide-to-the-rb
-  📝 Queued: rbi-issues-white-label-atm-operators-dir
+  📝 Queued: comprehensive-analysis-of-rbi-s-2026-kyc
   📝 Queued: bank-locker-safety-what-happens-if-your-
   📝 Queued: rbi-s-2026-framework-for-urban-co-operat
   📝 Queued: rbi-issues-new-rules-for-banks-to-freeze
   📝 Queued: rbi-master-directions-do-not-restrict-tr
   📝 Queued: calcutta-hc-sets-aside-bank-fraud-declar
   📝 Queued: rbi-orders-banks-to-alert-customers-befo
-  📝 Queued: rbi-revises-atm-rules-covers-cooperative
+  📝 Queued: how-a-credit-bureaus-data-reached-a-fint
+  📝 Queued: rbi-overhauls-kyc-framework-for-regional
   📝 Queued: rbi-mandates-uniform-sop-for-urban-co-op
   📝 Queued: rbi-approves-sbi-mutual-fund-to-acquire-
+  📝 Queued: rbi-mandates-standard-operating-procedur
+  📝 Queued: rbi-issues-uniform-sop-for-debit-holds-o
   📝 Queued: rbi-shifts-rbl-bank-and-emirates-nbd-mer
   📝 Queued: supreme-court-directs-banks-to-release-f
-  📝 Queued: hdfc-bank-class-action-deadline-today-fi
   📝 Queued: dcb-bank-rbi-approval-bandhan-mutual-fun
+  📝 Queued: rbi-extends-regulatory-directions-for-na
+  📝 Queued: j-k-police-warn-against-fake-instant-loa
+  📝 Queued: rbi-notification-no-rbi-2026-27-313-debi
   📝 Queued: rbi-issues-new-rules-for-payment-banks-t
   📝 Queued: rbi-notification-no-rbi-dpss-2026-27-477
   📝 Queued: rbi-atm-withdrawal-rule-2026-rs-10-000-c
-  📝 Queued: rbi-approves-sbi-mf-to-acquire-up-to-9-9
-  📝 Queued: rbi-approves-sbi-mutual-fund-s-proposal-
-  📝 Queued: income-tax-notification-no-155-2026-new-
-  📝 Queued: rbi-revises-atm-rules-10-000-cap-per-tra
+  📝 Queued: rbi-proposes-higher-interest-on-prematur
+  📝 Queued: sarfaesi-act-vs-mpid-act-supreme-court-r
   📝 Queued: union-protection-for-secured-creditors-o
+  📝 Queued: banks-or-depositors-first-supreme-court-
   📝 Queued: recovery-harassment-and-borrower-rights-
+  📝 Queued: rbi-proposes-easing-interest-penalty-on-
+  📝 Queued: rbi-proposes-easing-premature-withdrawal
+  📝 Queued: rbi-proposes-interest-for-early-nbfc-dep
+  📝 Queued: rbi-proposes-lower-penalty-for-early-wit
   📝 Queued: fema-rbi-rbi-money-mule-debit-hold-sop-d
   📝 Queued: fema-rbi-rbi-introduces-on-tap-licensing
   📝 Queued: fema-rbi-calcutta-hc-sets-aside-bank-fra
@@ -114,6 +122,6 @@ Queuing Academy content...
   📝 Queued: fema-rbi-former-director-gets-fema-pre-d
 
 ============================================================
-Done. 81 new items processed.
+Done. 89 new items processed.
 ============================================================
 
