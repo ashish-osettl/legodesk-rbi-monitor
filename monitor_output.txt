@@ -1,13 +1,13 @@
 
 ============================================================
-RBI Monitor v2 — 06 Dec 2026 11:16 UTC
+RBI Monitor v2 — 07 Dec 2026 12:31 UTC
 ============================================================
 
 Fetching Google News RSS feeds...
   ✅ Google News: RBI circular notification lender NBFC ba: 10 items
-  ✅ Google News: RBI directions banking regulation 2025 2: 63 items
+  ⚠️  Google News: RBI directions banking regulation 2025 2: HTTP Error 429: Too Many Requests
   ✅ Google News: Reserve Bank India NPA recovery SARFAESI: 5 items
-  ✅ Google News: RBI Fair Practices Code collections: 6 items
+  ⚠️  Google News: RBI Fair Practices Code collections: HTTP Error 429: Too Many Requests
   ✅ Google News: RBI NBFC directions penalty circular: 5 items
 
 Fetching aggregator RSS feeds...
@@ -20,8 +20,8 @@ Fetching aggregator RSS feeds...
 Running Claude web search for RBI updates...
   ⚠️  Claude web search: HTTP Error 400: Bad Request
 
-Total items fetched: 166
-New lender-relevant items (deduplicated): 107
+Total items fetched: 97
+New lender-relevant items (deduplicated): 67
 
 Running AI analysis...
   ⚠️  AI analysis failed: HTTP Error 400: Bad Request
@@ -32,65 +32,27 @@ Sending notifications...
 
 Queuing Academy content...
   📝 Queued: rbi-s-draft-wilful-defaulter-directions-
-  📝 Queued: rbi-proposes-new-rules-for-nbfc-and-hfc-
   📝 Queued: rbi-allows-nbfcs-hfcs-aifis-to-borrow-le
+  📝 Queued: rbi-issues-new-directions-for-call-notic
   📝 Queued: rbi-opens-term-money-market-to-corporate
   📝 Queued: rbi-allows-companies-to-lend-in-term-mon
-  📝 Queued: rbi-opens-term-money-market-to-nbfcs-the
-  📝 Queued: rbi-issues-new-directions-for-call-notic
+  📝 Queued: rbi-draft-wilful-defaulters-directions-2
   📝 Queued: bajaj-finance-to-auction-gold-pledged-by
+  📝 Queued: rbi-opens-term-money-market-to-nbfcs-the
   📝 Queued: rbi-wilful-defaulter-rules-tougher-norms
   📝 Queued: rbi-opens-term-money-market-to-nbfcs-rai
-  📝 Queued: press-releases-reserve-bank-of-india
-  📝 Queued: rbi-notifies-rbi-nbfc-securitisation-tra
-  📝 Queued: rbi-consolidates-atm-and-pos-cash-withdr
-  📝 Queued: rbi-introduces-on-tap-licensing-and-regu
-  📝 Queued: rbi-extends-restrictions-on-nasik-jilha-
-  📝 Queued: year-ender-2026-7-key-rbi-rule-changes-a
-  📝 Queued: rbi-ombudsman-complaints-rise-24-in-fy-2
-  📝 Queued: special-purpose-ppi-may-be-loaded-by-a-c
-  📝 Queued: rbi-cautions-banks-nbfcs-against-unilate
-  📝 Queued: rbi-repeals-2025-urban-co-operative-bank
-  📝 Queued: rbi-restricts-two-maharashtra-cooperativ
-  📝 Queued: rbi-money-mule-debit-hold-sop-draft-to-f
-  📝 Queued: rbi-s-new-on-tap-licensing-framework-for
-  📝 Queued: home-loan-closed-your-bank-could-owe-you
-  📝 Queued: bank-locker-safety-what-happens-if-your-
-  📝 Queued: rbi-tightens-universal-banking-licence-n
-  📝 Queued: private-banks-account-for-highest-share-
-  📝 Queued: have-fd-with-bajaj-finance-shriram-finan
-  📝 Queued: rbi-monetary-policy-december-2026-repo-r
-  📝 Queued: supreme-court-directs-banks-to-release-f
-  📝 Queued: small-finance-banks-need-50-000-crore-as
-  📝 Queued: rbi-mandates-uniform-sop-for-urban-co-op
-  📝 Queued: rbi-proposes-framework-allowing-banks-to
-  📝 Queued: rbi-shifts-rbl-bank-and-emirates-nbd-mer
-  📝 Queued: money-stuck-in-nagpur-s-nirmal-urban-coo
-  📝 Queued: rbi-issues-non-resident-investment-in-de
-  📝 Queued: highest-fixed-deposit-interest-rates-in-
-  📝 Queued: dcb-bank-rbi-approval-bandhan-mutual-fun
-  📝 Queued: rbi-extends-regulatory-directions-for-na
-  📝 Queued: rbi-proposes-general-purpose-bonds-to-he
-  📝 Queued: rbi-notification-no-rbi-dor-2026-27-321-
-  📝 Queued: rbi-notification-no-rbi-2026-27-313-debi
-  📝 Queued: rbi-issues-new-rules-for-payment-banks-t
-  📝 Queued: rbi-raises-bar-for-small-finance-banks-s
-  📝 Queued: rbi-notification-no-rbi-dpss-2026-27-477
-  📝 Queued: rbi-notification-no-rbi-2026-27-317-auth
-  📝 Queued: know-rbis-proposed-fd-rules-direct-bank-
   📝 Queued: sarfaesi-act-vs-mpid-act-supreme-court-r
-  📝 Queued: do-secured-creditors-under-the-sarfaesi-
   📝 Queued: rbi-master-directions-do-not-restrict-tr
+  📝 Queued: do-secured-creditors-under-the-sarfaesi-
   📝 Queued: chhattisgarh-couple-defaults-on-rs-40-la
   📝 Queued: banks-or-depositors-first-supreme-court-
-  📝 Queued: rbi-sees-no-systemic-risk-in-gold-loans-
-  📝 Queued: rbi-flags-rural-demand-risks-from-weak-m
-  📝 Queued: gold-loans-rbi-urges-lenders-to-take-emp
-  📝 Queued: recovery-harassment-and-borrower-rights-
-  📝 Queued: rbi-proposes-easing-premature-withdrawal
   📝 Queued: rbi-proposes-interest-for-early-nbfc-dep
-  📝 Queued: rbi-proposes-changes-to-nbfc-deposit-rep
+  📝 Queued: rbi-proposes-easing-premature-withdrawal
+  📝 Queued: rbi-invites-comments-on-draft-nbfc-and-h
   📝 Queued: rbi-proposes-lower-penalty-for-early-wit
+  📝 Queued: fema-rbi-rbi-proposes-25-tier-1-capital-
+  📝 Queued: fema-rbi-rbi-draft-wilful-defaulters-dir
+  📝 Queued: fema-rbi-rbi-invites-comments-on-draft-n
   📝 Queued: fema-rbi-rbi-raises-standing-liquidity-f
   📝 Queued: fema-rbi-rbi-revises-penal-interest-rate
   📝 Queued: fema-rbi-rbi-removes-corporate-bond-inve
@@ -136,10 +98,8 @@ Queuing Academy content...
   📝 Queued: fema-rbi-rbi-lrs-remittance-through-auth
   📝 Queued: fema-rbi-iifl-capital-services-currency-
   📝 Queued: fema-rbi-personal-guarantees-for-uae-com
-  📝 Queued: fema-rbi-rbi-faqs-on-all-you-wanted-to-k
-  📝 Queued: fema-rbi-rbi-domestic-money-transfer-dir
 
 ============================================================
-Done. 107 new items processed.
+Done. 67 new items processed.
 ============================================================
 
