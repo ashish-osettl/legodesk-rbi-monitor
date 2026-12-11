@@ -1,14 +1,14 @@
 
 ============================================================
-RBI Monitor v2 — 10 Dec 2026 17:35 UTC
+RBI Monitor v2 — 11 Dec 2026 18:55 UTC
 ============================================================
 
 Fetching Google News RSS feeds...
-  ✅ Google News: RBI circular notification lender NBFC ba: 5 items
-  ✅ Google News: RBI directions banking regulation 2025 2: 55 items
-  ✅ Google News: Reserve Bank India NPA recovery SARFAESI: 4 items
-  ✅ Google News: RBI Fair Practices Code collections: 3 items
-  ✅ Google News: RBI NBFC directions penalty circular: 5 items
+  ✅ Google News: RBI circular notification lender NBFC ba: 4 items
+  ✅ Google News: RBI directions banking regulation 2025 2: 57 items
+  ✅ Google News: Reserve Bank India NPA recovery SARFAESI: 2 items
+  ✅ Google News: RBI Fair Practices Code collections: 1 items
+  ✅ Google News: RBI NBFC directions penalty circular: 8 items
 
 Fetching aggregator RSS feeds...
   ⚠️  Taxmann — RBI Updates: syntax error: line 1, column 0
@@ -21,7 +21,7 @@ Running Claude web search for RBI updates...
   ⚠️  Claude web search: HTTP Error 400: Bad Request
 
 Total items fetched: 149
-New lender-relevant items (deduplicated): 90
+New lender-relevant items (deduplicated): 97
 
 Running AI analysis...
   ⚠️  AI analysis failed: HTTP Error 400: Bad Request
@@ -31,51 +31,59 @@ Sending notifications...
   ⚠️  Email failed: Connection unexpectedly closed
 
 Queuing Academy content...
-  📝 Queued: rbi-s-draft-wilful-defaulter-directions-
   📝 Queued: banks-to-stop-sms-alerts-for-transaction
   📝 Queued: rbi-draft-wilful-defaulters-directions-2
-  📝 Queued: bajaj-finance-to-auction-gold-pledged-by
+  📝 Queued: rbi-proposes-tracking-indirect-ownership
   📝 Queued: press-releases-reserve-bank-of-india
-  📝 Queued: rbi-proposes-raising-wilful-defaulter-th
   📝 Queued: rbi-seeks-public-input-on-wilful-and-lar
-  📝 Queued: year-ender-2026-7-key-rbi-rule-changes-a
+  📝 Queued: rbi-notification-no-rbi-2026-27-328-conc
   📝 Queued: rbi-draft-rules-require-lenders-to-spell
-  📝 Queued: rbi-proposes-nbfcs-disclose-loan-interes
-  📝 Queued: rbi-proposes-new-loan-interest-rate-disc
-  📝 Queued: rbi-notifies-rbi-nbfc-securitisation-tra
-  📝 Queued: reserve-bank-of-india-universal-banks-li
-  📝 Queued: rbi-proposes-25-tier-1-capital-cap-on-ba
+  📝 Queued: rbi-s-new-nbfc-rules-could-put-tata-trus
+  📝 Queued: rbi-rural-co-operative-banks-concentrati
+  📝 Queued: rbi-notification-no-rbi-dor-2026-27-321-
+  📝 Queued: rbi-proposes-tighter-rules-for-acquiring
+  📝 Queued: rbi-notification-no-rbi-2026-27-330-repe
   📝 Queued: rbi-draft-sixth-amendment-2026-enhanced-
-  📝 Queued: rbi-proposes-a-common-disclosure-framewo
-  📝 Queued: rbi-s-new-ai-rules-inside-india-s-counte
-  📝 Queued: bank-of-baroda-deems-nina-nagpal-re-elec
+  📝 Queued: rbi-proposes-25-tier-1-capital-cap-on-ba
+  📝 Queued: rbi-repeals-rural-co-operative-banks-con
   📝 Queued: rbi-invites-comments-on-draft-nbfc-and-h
-  📝 Queued: rbi-penalises-two-co-op-banks-for-regula
-  📝 Queued: rbi-extends-directions-on-mogaveera-co-o
+  📝 Queued: rbi-revises-housing-loan-tenor-moratoriu
+  📝 Queued: rbi-proposes-nbfcs-disclose-loan-interes
   📝 Queued: rbi-s-new-loan-rules-banks-may-soon-have
-  📝 Queued: rbi-proposes-new-rules-for-loan-rates-wh
-  📝 Queued: rbi-rules-on-loan-recovery-what-can-bank
-  📝 Queued: why-india-s-bilateral-upi-linkages-need-
+  📝 Queued: rbi-proposes-a-common-disclosure-framewo
+  📝 Queued: rbi-proposes-new-loan-interest-rate-disc
+  📝 Queued: rbi-s-new-ai-rules-inside-india-s-counte
+  📝 Queued: rbi-issues-draft-2026-directions-on-wilf
+  📝 Queued: rbi-amends-credit-facility-directions-to
+  📝 Queued: bank-of-baroda-deems-nina-nagpal-re-elec
+  📝 Queued: rbi-raises-housing-loan-limit-for-rural-
   📝 Queued: rbi-invites-public-comments-on-draft-nbf
-  📝 Queued: rbi-proposes-greater-transparency-in-ban
-  📝 Queued: rbi-proposes-stricter-loan-interest-rate
-  📝 Queued: new-tax-law-weekly-credit-scores-stricte
+  📝 Queued: rbi-rescinds-2025-concentration-risk-dir
   📝 Queued: rbi-proposes-sixth-amendment-directions-
-  📝 Queued: small-finance-banks-need-50-000-crore-as
-  📝 Queued: rbi-finalises-fourfold-increase-in-housi
-  📝 Queued: rbi-issues-final-guidance-on-regulatory-
+  📝 Queued: rbi-proposes-stricter-loan-interest-rate
+  📝 Queued: rbi-proposes-greater-transparency-in-ban
+  📝 Queued: gold-loan-crisis-why-are-banks-auctionin
+  📝 Queued: sbi-hdfc-bank-and-other-lenders-to-stop-
+  📝 Queued: rbi-extends-regulatory-directions-on-lok
   📝 Queued: rbi-wants-banks-to-spell-out-loan-intere
-  📝 Queued: hdfc-bank-postal-ballot-2026-key-resolut
+  📝 Queued: new-tax-law-weekly-credit-scores-stricte
+  📝 Queued: kotak-mahindra-bank-limited-completes-rs
   📝 Queued: svatantra-inspections-flagged-npa-kyc-an
   📝 Queued: hdfc-bank-nse-hdfcbank-seeks-shareholder
-  📝 Queued: rbi-notification-no-rbi-dor-2026-27-321-
-  📝 Queued: rbi-restricts-two-maharashtra-cooperativ
+  📝 Queued: kill-switch-for-ai-banking-banks-may-no-
   📝 Queued: rbi-proposes-new-rules-for-banks-to-disc
-  📝 Queued: do-secured-creditors-under-the-sarfaesi-
+  📝 Queued: rbi-issues-ai-guidelines-says-banks-must
   📝 Queued: chhattisgarh-couple-defaults-on-rs-40-la
   📝 Queued: rbi-sees-no-systemic-risk-in-gold-loans-
-  📝 Queued: rbi-flags-rural-demand-risks-from-weak-m
+  📝 Queued: rbi-penalises-three-finance-companies-ca
+  📝 Queued: rbi-fines-globe-fincap-4-50-lakh-for-ass
+  📝 Queued: srg-housing-finance-rbi-penalty-npa-clas
   📝 Queued: banks-should-mention-fixed-rates-floatin
+  📝 Queued: fema-rbi-rbi-revises-earlier-instruction
+  📝 Queued: fema-rbi-rbi-repeals-rural-co-operative-
+  📝 Queued: fema-rbi-rbi-revises-housing-loan-tenor-
+  📝 Queued: fema-rbi-rbi-rural-co-operative-banks-co
+  📝 Queued: fema-rbi-rbi-assigns-canara-bank-lead-ba
   📝 Queued: fema-rbi-rbi-draft-sixth-amendment-2026-
   📝 Queued: fema-rbi-icici-bank-money2world-internat
   📝 Queued: fema-rbi-rbi-proposes-25-tier-1-capital-
@@ -120,9 +128,8 @@ Queuing Academy content...
   📝 Queued: fema-rbi-reserve-bank-of-india-small-fin
   📝 Queued: fema-rbi-rbi-commercial-banks-securitisa
   📝 Queued: fema-rbi-rbi-proposes-preventive-safegua
-  📝 Queued: fema-rbi-rbi-snfa-r899-return-nbfc-prude
 
 ============================================================
-Done. 90 new items processed.
+Done. 97 new items processed.
 ============================================================
 
