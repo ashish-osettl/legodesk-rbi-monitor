@@ -1,14 +1,14 @@
 
 ============================================================
-RBI Monitor v2 — 11 Dec 2026 18:55 UTC
+RBI Monitor v2 — 12 Dec 2026 17:37 UTC
 ============================================================
 
 Fetching Google News RSS feeds...
   ✅ Google News: RBI circular notification lender NBFC ba: 4 items
-  ✅ Google News: RBI directions banking regulation 2025 2: 57 items
-  ✅ Google News: Reserve Bank India NPA recovery SARFAESI: 2 items
-  ✅ Google News: RBI Fair Practices Code collections: 1 items
-  ✅ Google News: RBI NBFC directions penalty circular: 8 items
+  ✅ Google News: RBI directions banking regulation 2025 2: 63 items
+  ✅ Google News: Reserve Bank India NPA recovery SARFAESI: 1 items
+  ✅ Google News: RBI Fair Practices Code collections: 0 items
+  ✅ Google News: RBI NBFC directions penalty circular: 7 items
 
 Fetching aggregator RSS feeds...
   ⚠️  Taxmann — RBI Updates: syntax error: line 1, column 0
@@ -20,8 +20,8 @@ Fetching aggregator RSS feeds...
 Running Claude web search for RBI updates...
   ⚠️  Claude web search: HTTP Error 400: Bad Request
 
-Total items fetched: 149
-New lender-relevant items (deduplicated): 97
+Total items fetched: 152
+New lender-relevant items (deduplicated): 104
 
 Running AI analysis...
   ⚠️  AI analysis failed: HTTP Error 400: Bad Request
@@ -32,52 +32,59 @@ Sending notifications...
 
 Queuing Academy content...
   📝 Queued: banks-to-stop-sms-alerts-for-transaction
-  📝 Queued: rbi-draft-wilful-defaulters-directions-2
   📝 Queued: rbi-proposes-tracking-indirect-ownership
+  📝 Queued: gold-loan-crisis-why-are-banks-auctionin
   📝 Queued: press-releases-reserve-bank-of-india
+  📝 Queued: rbi-proposes-raising-wilful-defaulter-th
   📝 Queued: rbi-seeks-public-input-on-wilful-and-lar
-  📝 Queued: rbi-notification-no-rbi-2026-27-328-conc
-  📝 Queued: rbi-draft-rules-require-lenders-to-spell
-  📝 Queued: rbi-s-new-nbfc-rules-could-put-tata-trus
-  📝 Queued: rbi-rural-co-operative-banks-concentrati
-  📝 Queued: rbi-notification-no-rbi-dor-2026-27-321-
   📝 Queued: rbi-proposes-tighter-rules-for-acquiring
-  📝 Queued: rbi-notification-no-rbi-2026-27-330-repe
-  📝 Queued: rbi-draft-sixth-amendment-2026-enhanced-
+  📝 Queued: rbi-rural-co-operative-banks-concentrati
+  📝 Queued: rbi-s-new-nbfc-rules-could-put-tata-trus
+  📝 Queued: rbi-proposal-no-more-vague-loan-rates-be
+  📝 Queued: rbi-s-draft-nbfc-ownership-rules-what-th
+  📝 Queued: rbi-proposes-nbfcs-disclose-loan-interes
   📝 Queued: rbi-proposes-25-tier-1-capital-cap-on-ba
+  📝 Queued: rbi-issues-draft-amendment-directions-on
+  📝 Queued: rbi-draft-sixth-amendment-2026-enhanced-
+  📝 Queued: rbi-draft-rules-require-lenders-to-spell
   📝 Queued: rbi-repeals-rural-co-operative-banks-con
   📝 Queued: rbi-invites-comments-on-draft-nbfc-and-h
-  📝 Queued: rbi-revises-housing-loan-tenor-moratoriu
-  📝 Queued: rbi-proposes-nbfcs-disclose-loan-interes
-  📝 Queued: rbi-s-new-loan-rules-banks-may-soon-have
-  📝 Queued: rbi-proposes-a-common-disclosure-framewo
-  📝 Queued: rbi-proposes-new-loan-interest-rate-disc
-  📝 Queued: rbi-s-new-ai-rules-inside-india-s-counte
   📝 Queued: rbi-issues-draft-2026-directions-on-wilf
-  📝 Queued: rbi-amends-credit-facility-directions-to
+  📝 Queued: rbi-revises-housing-loan-tenor-moratoriu
   📝 Queued: bank-of-baroda-deems-nina-nagpal-re-elec
+  📝 Queued: rbi-amends-credit-facility-directions-to
   📝 Queued: rbi-raises-housing-loan-limit-for-rural-
   📝 Queued: rbi-invites-public-comments-on-draft-nbf
+  📝 Queued: how-fixed-deposit-auto-renewal-may-lock-
   📝 Queued: rbi-rescinds-2025-concentration-risk-dir
   📝 Queued: rbi-proposes-sixth-amendment-directions-
-  📝 Queued: rbi-proposes-stricter-loan-interest-rate
-  📝 Queued: rbi-proposes-greater-transparency-in-ban
-  📝 Queued: gold-loan-crisis-why-are-banks-auctionin
-  📝 Queued: sbi-hdfc-bank-and-other-lenders-to-stop-
-  📝 Queued: rbi-extends-regulatory-directions-on-lok
+  📝 Queued: fixed-deposit-interest-rates-december-20
   📝 Queued: rbi-wants-banks-to-spell-out-loan-intere
   📝 Queued: new-tax-law-weekly-credit-scores-stricte
+  📝 Queued: rbi-extends-regulatory-directions-on-lok
   📝 Queued: kotak-mahindra-bank-limited-completes-rs
   📝 Queued: svatantra-inspections-flagged-npa-kyc-an
+  📝 Queued: hdfc-bank-postal-ballot-2026-key-resolut
   📝 Queued: hdfc-bank-nse-hdfcbank-seeks-shareholder
+  📝 Queued: rbi-notification-no-rbi-2026-27-328-conc
+  📝 Queued: rbi-notification-no-rbi-2026-27-330-repe
+  📝 Queued: rbi-notification-no-rbi-dor-2026-27-321-
+  📝 Queued: rbi-notification-no-rbi-fmrd-2026-27-481
+  📝 Queued: rbi-notification-no-rbi-2026-27-327-guid
+  📝 Queued: rbi-proposes-new-loan-interest-rate-disc
+  📝 Queued: rbi-proposes-a-common-disclosure-framewo
+  📝 Queued: rbi-notification-no-fema-396-5-2026-rb-f
+  📝 Queued: rbi-s-new-ai-rules-inside-india-s-counte
   📝 Queued: kill-switch-for-ai-banking-banks-may-no-
+  📝 Queued: rbi-s-new-loan-rules-banks-may-soon-have
+  📝 Queued: rbi-proposes-new-grievance-redress-rules
+  📝 Queued: rbi-proposes-stricter-loan-interest-rate
+  📝 Queued: sebi-circular-no-ho-49-14-15-6-2026-cfd-
   📝 Queued: rbi-proposes-new-rules-for-banks-to-disc
-  📝 Queued: rbi-issues-ai-guidelines-says-banks-must
   📝 Queued: chhattisgarh-couple-defaults-on-rs-40-la
-  📝 Queued: rbi-sees-no-systemic-risk-in-gold-loans-
   📝 Queued: rbi-penalises-three-finance-companies-ca
-  📝 Queued: rbi-fines-globe-fincap-4-50-lakh-for-ass
   📝 Queued: srg-housing-finance-rbi-penalty-npa-clas
+  📝 Queued: rbi-fines-globe-fincap-4-50-lakh-for-ass
   📝 Queued: banks-should-mention-fixed-rates-floatin
   📝 Queued: fema-rbi-rbi-revises-earlier-instruction
   📝 Queued: fema-rbi-rbi-repeals-rural-co-operative-
@@ -130,6 +137,6 @@ Queuing Academy content...
   📝 Queued: fema-rbi-rbi-proposes-preventive-safegua
 
 ============================================================
-Done. 97 new items processed.
+Done. 104 new items processed.
 ============================================================
 
