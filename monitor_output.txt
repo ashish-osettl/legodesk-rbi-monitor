@@ -1,13 +1,13 @@
 
 ============================================================
-RBI Monitor v2 — 16 Dec 2026 13:53 UTC
+RBI Monitor v2 — 17 Dec 2026 09:08 UTC
 ============================================================
 
 Fetching Google News RSS feeds...
   ✅ Google News: RBI circular notification lender NBFC ba: 4 items
-  ✅ Google News: RBI directions banking regulation 2025 2: 62 items
-  ✅ Google News: Reserve Bank India NPA recovery SARFAESI: 2 items
-  ✅ Google News: RBI Fair Practices Code collections: 2 items
+  ✅ Google News: RBI directions banking regulation 2025 2: 60 items
+  ✅ Google News: Reserve Bank India NPA recovery SARFAESI: 3 items
+  ✅ Google News: RBI Fair Practices Code collections: 3 items
   ✅ Google News: RBI NBFC directions penalty circular: 3 items
 
 Fetching aggregator RSS feeds...
@@ -18,62 +18,67 @@ Fetching aggregator RSS feeds...
   ⚠️  Taxmann — NBFC: syntax error: line 1, column 0
 
 Running Claude web search for RBI updates...
-  ✅ Claude web search: 6 RBI items found
+  ✅ Claude web search: 5 RBI items found
 
-Total items fetched: 156
-New lender-relevant items (deduplicated): 99
+Total items fetched: 155
+New lender-relevant items (deduplicated): 103
 
 Running AI analysis...
-  ⚠️  AI analysis failed: Expecting ',' delimiter: line 81 column 346 (char 9713)
+  ⚠️  AI analysis failed: Unterminated string starting at: line 77 column 18 (char 9707)
 
 Sending notifications...
   ✅ Google Chat sent (HTTP 200)
   ⚠️  Email failed: Connection unexpectedly closed
 
 Queuing Academy content...
-  📝 Queued: rbi-draft-stops-short-of-banning-pe-cont
-  📝 Queued: rbi-revises-urban-co-operative-banks-bus
-  📝 Queued: rbi-issues-nine-draft-directions-on-loan
-  📝 Queued: rbi-proposes-raising-wilful-defaulter-th
-  📝 Queued: fig-paper-no-63-preventing-cyber-enabled
   📝 Queued: correcting-credit-report-errors-in-india
+  📝 Queued: rbi-draft-stops-short-of-banning-pe-cont
+  📝 Queued: rbi-revises-payments-banks-branch-author
+  📝 Queued: fig-paper-no-63-preventing-cyber-enabled
+  📝 Queued: rbi-notification-no-rbi-2026-27-328-conc
   📝 Queued: rbi-rural-co-operative-banks-concentrati
-  📝 Queued: rbi-invites-public-comments-on-draft-nbf
+  📝 Queued: rbi-s-draft-nbfc-ownership-rules-what-th
   📝 Queued: arc-boards-in-a-changing-landscape-law-a
   📝 Queued: rbi-s-new-nbfc-rules-could-put-tata-trus
-  📝 Queued: rbi-s-draft-nbfc-ownership-rules-what-th
   📝 Queued: rbi-proposes-revised-nbfc-shareholding-a
+  📝 Queued: rbi-notification-no-rbi-2026-27-333-new-
+  📝 Queued: rbi-notification-no-rbi-2026-27-338-rura
   📝 Queued: rbi-repeals-rural-co-operative-banks-con
-  📝 Queued: rbi-revises-payments-banks-branch-author
   📝 Queued: rbi-issues-eight-draft-directions-to-str
-  📝 Queued: personal-loan-rules-2026-key-rbi-changes
   📝 Queued: rbi-revises-housing-loan-tenor-moratoriu
-  📝 Queued: rbi-raises-housing-loan-limit-for-rural-
-  📝 Queued: rbi-seeks-greater-oversight-of-nbfc-owne
-  📝 Queued: rbi-nod-allows-lic-to-raise-hdfc-bank-st
-  📝 Queued: rbi-wants-banks-to-take-customer-complai
-  📝 Queued: rbi-allows-banks-to-block-suspicious-tra
+  📝 Queued: rbi-notification-no-rbi-2026-27-330-repe
+  📝 Queued: rbi-removes-credit-disbursal-loan-recove
   📝 Queued: bank-of-baroda-deems-nina-nagpal-re-elec
-  📝 Queued: rbi-proposes-new-rules-for-loan-rates-wh
+  📝 Queued: rbi-notifies-2026-amendments-to-branch-a
+  📝 Queued: rbi-raises-housing-loan-limit-for-rural-
+  📝 Queued: rbi-permits-rural-co-operative-banks-to-
+  📝 Queued: personal-loan-rules-2026-key-rbi-changes
+  📝 Queued: rbi-nod-allows-lic-to-raise-hdfc-bank-st
+  📝 Queued: rbi-seeks-greater-oversight-of-nbfc-owne
+  📝 Queued: rbi-wants-banks-to-take-customer-complai
+  📝 Queued: rbi-notifies-reserve-bank-of-india-local
+  📝 Queued: rbi-asks-banks-to-strengthen-cyber-defen
+  📝 Queued: rbi-notifies-urban-co-operative-banks-br
+  📝 Queued: understanding-rbi-s-new-draft-amendment-
+  📝 Queued: rbi-notifies-revised-small-finance-banks
+  📝 Queued: rbi-issues-2026-amendment-directions-rev
+  📝 Queued: rbi-allows-banks-to-block-suspicious-tra
+  📝 Queued: rbi-amends-payments-banks-branch-authori
+  📝 Queued: gold-loan-crisis-why-are-banks-auctionin
   📝 Queued: new-tax-law-weekly-credit-scores-stricte
-  📝 Queued: rbi-seeks-public-comments-on-draft-direc
   📝 Queued: sebi-overhauls-periodic-reporting-framew
   📝 Queued: kotak-mahindra-bank-limited-completes-rs
-  📝 Queued: rbi-imposes-4-50-lakh-penalty-on-srg-hou
   📝 Queued: rbi-extends-regulatory-directions-on-lok
-  📝 Queued: rbi-notification-no-rbi-2026-27-328-conc
-  📝 Queued: rbi-s-new-ai-rules-inside-india-s-counte
-  📝 Queued: rbi-notification-no-rbi-2026-27-330-repe
-  📝 Queued: rbi-releases-ai-guidance-2026-for-banks-
+  📝 Queued: nbfc-investors-face-tougher-rbi-checks-a
   📝 Queued: rbi-proposes-new-grievance-redress-rules
-  📝 Queued: rbi-proposes-new-loan-interest-rate-disc
-  📝 Queued: gold-loan-crisis-why-are-banks-auctionin
   📝 Queued: lei-registration-for-msmes-what-the-rbi-
   📝 Queued: rbi-proposes-easier-nbfc-deposit-withdra
   📝 Queued: rbi-issues-ai-guidelines-says-banks-must
+  📝 Queued: sarfaesi-rule-9-5-forfeiture-does-not-ap
   📝 Queued: bgssl-exam-2026-most-expected-repeated-b
   📝 Queued: rbi-penalises-three-finance-companies-ca
   📝 Queued: rbi-wants-to-ease-rules-for-nbfc-deposit
+  📝 Queued: rbi-cancels-registrations-of-63-nbfcs-fi
   📝 Queued: fema-rbi-rbi-permits-rural-co-operative-
   📝 Queued: fema-rbi-rbi-revises-urban-co-operative-
   📝 Queued: fema-rbi-rbi-revises-regional-rural-bank
@@ -125,13 +130,12 @@ Queuing Academy content...
   📝 Queued: fema-rbi-rbi-proposes-stop-switch-and-tr
   📝 Queued: fema-rbi-rbi-draft-directions-2026-propo
   📝 Queued: draft-amendment-directions-on-internal-g
-  📝 Queued: rbi-circular-rbi-2026-27-331-swap-facili
-  📝 Queued: rbi-branch-authorisation-amendment-direc
-  📝 Queued: monetary-penalties-on-three-finance-comp
-  📝 Queued: cancellation-of-certificates-of-registra
-  📝 Queued: rbi-draft-amendment-directions-on-nbfc-a
+  📝 Queued: rbi-small-finance-banks-branch-authorisa
+  📝 Queued: draft-amendment-directions-on-disclosure
+  📝 Queued: rbi-imposes-monetary-penalty-on-himachal
+  📝 Queued: rbi-imposes-monetary-penalties-on-3-fina
 
 ============================================================
-Done. 99 new items processed.
+Done. 103 new items processed.
 ============================================================
 
