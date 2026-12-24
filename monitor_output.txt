@@ -1,13 +1,13 @@
 
 ============================================================
-RBI Monitor v2 — 23 Dec 2026 09:28 UTC
+RBI Monitor v2 — 24 Dec 2026 09:44 UTC
 ============================================================
 
 Fetching Google News RSS feeds...
-  ✅ Google News: RBI circular notification lender NBFC ba: 4 items
-  ✅ Google News: RBI directions banking regulation 2025 2: 41 items
-  ✅ Google News: Reserve Bank India NPA recovery SARFAESI: 10 items
-  ✅ Google News: RBI Fair Practices Code collections: 1 items
+  ✅ Google News: RBI circular notification lender NBFC ba: 6 items
+  ✅ Google News: RBI directions banking regulation 2025 2: 46 items
+  ✅ Google News: Reserve Bank India NPA recovery SARFAESI: 9 items
+  ✅ Google News: RBI Fair Practices Code collections: 0 items
   ✅ Google News: RBI NBFC directions penalty circular: 5 items
 
 Fetching aggregator RSS feeds...
@@ -18,62 +18,66 @@ Fetching aggregator RSS feeds...
   ⚠️  Taxmann — NBFC: syntax error: line 1, column 0
 
 Running Claude web search for RBI updates...
-  ✅ Claude web search: 6 RBI items found
+  ✅ Claude web search: 0 RBI items found
 
-Total items fetched: 144
-New lender-relevant items (deduplicated): 103
+Total items fetched: 143
+New lender-relevant items (deduplicated): 101
 
 Running AI analysis...
-  ⚠️  AI analysis failed: Unterminated string starting at: line 103 column 9 (char 9568)
+  ⚠️  AI analysis failed: Unterminated string starting at: line 85 column 18 (char 10202)
 
 Sending notifications...
   ✅ Google Chat sent (HTTP 200)
   ⚠️  Email failed: Connection unexpectedly closed
 
 Queuing Academy content...
+  📝 Queued: rbi-issues-call-notice-and-term-money-ma
   📝 Queued: rbi-s-11-major-regulatory-decisions-for-
   📝 Queued: gold-loans-finance-ministry-says-rbi-adv
+  📝 Queued: rbi-issues-secondary-market-government-s
   📝 Queued: no-proposal-to-amend-existing-gold-loan-
   📝 Queued: no-proposal-to-amend-gold-loan-norms-rbi
   📝 Queued: notifications-reserve-bank-of-india
+  📝 Queued: reserve-bank-of-india-digital-payments-d
   📝 Queued: kotak-mahindra-bank-gets-rbi-approval-to
-  📝 Queued: rbi-notification-no-rbi-2026-27-334-new-
-  📝 Queued: rbi-issues-secondary-market-government-s
   📝 Queued: rbi-notification-no-rbi-dor-2026-27-342-
-  📝 Queued: rbi-notification-no-rbi-2026-27-333-new-
-  📝 Queued: rbi-notification-no-rbi-2026-27-338-rura
-  📝 Queued: rbi-notification-no-rbi-dor-2026-27-345-
+  📝 Queued: rbi-overhauls-commercial-banks-branch-au
   📝 Queued: rbi-issues-amendment-directions-to-harmo
   📝 Queued: rbi-notification-no-rbi-dor-2026-27-346-
+  📝 Queued: rbi-notification-no-rbi-dor-2026-27-340-
   📝 Queued: rbi-notification-no-rbi-dor-2026-27-343-
-  📝 Queued: single-access-route-and-wider-debt-marke
-  📝 Queued: rbi-overhauls-commercial-banks-branch-au
-  📝 Queued: rbi-revises-payments-banks-branch-author
-  📝 Queued: rbi-strengthens-governance-and-internal-
-  📝 Queued: rbi-strengthens-payments-banks-risk-mana
+  📝 Queued: rbi-notification-no-rbi-dor-2026-27-339-
+  📝 Queued: rbi-notification-no-rbi-dor-2026-27-341-
+  📝 Queued: rbi-notification-no-rbi-dor-2026-27-344-
   📝 Queued: kotak-mahindra-bank-gets-rbi-nod-to-acqu
+  📝 Queued: single-access-route-and-wider-debt-marke
   📝 Queued: rbi-issues-asset-reconstruction-companie
+  📝 Queued: rbi-strengthens-governance-and-internal-
   📝 Queued: rbi-clears-kotak-mahindra-bank-to-buy-up
+  📝 Queued: rbi-issues-2026-governance-amendments-fo
+  📝 Queued: reserve-bank-of-india-notifies-urban-co-
+  📝 Queued: rbi-issues-amendment-directions-on-contr
+  📝 Queued: rbi-issues-second-amendment-directions-2
+  📝 Queued: rbi-issues-second-amendment-directions-o
+  📝 Queued: rbi-notifies-second-amendment-directions
+  📝 Queued: rbi-issues-nbfc-governance-second-amendm
+  📝 Queued: rbi-issues-second-amendment-to-commercia
   📝 Queued: rbi-allows-kotak-mahindra-bank-to-acquir
-  📝 Queued: rbi-approves-kotak-mahindra-proposal-to-
-  📝 Queued: andhra-pradesh-nine-directors-resign-fro
   📝 Queued: indusind-bank-says-rbi-clears-hdfc-group
   📝 Queued: ujjivan-small-finance-bank-rbi-approves-
   📝 Queued: rbi-extends-valsad-mahila-bank-restricti
   📝 Queued: rbi-paves-way-for-kotak-s-stake-acquisit
+  📝 Queued: kotak-mahindra-bank-board-approves-propo
   📝 Queued: bank-of-maharashtra-cyber-attack-what-sh
+  📝 Queued: rbi-approves-kotak-mahindra-bank-s-plan-
   📝 Queued: rbi-allows-kotak-bank-to-acquire-up-to-9
   📝 Queued: psbs-financial-health-improves-over-5-ye
   📝 Queued: state-banks-safe-from-mergers-defaulters
   📝 Queued: high-courts-can-designate-routing-india-
   📝 Queued: indian-banks-enter-new-growth-phase-afte
-  📝 Queued: sarfaesi-rule-9-5-forfeiture-does-not-ap
   📝 Queued: psu-bank-merger-govt-says-no-proposal-un
   📝 Queued: no-plans-to-merge-or-disinvest-public-se
   📝 Queued: centre-rules-out-privatisation-or-merger
-  📝 Queued: rbi-penalises-nbfcs-hfcs-nearly-rs-1-8-c
-  📝 Queued: itat-cochin-allows-deduction-for-rbi-pen
-  📝 Queued: rbi-penalises-nbfcs-and-hfcs-rs-1-80-cro
   📝 Queued: banks-face-funding-pressure-as-liquidity
   📝 Queued: fema-rbi-rbi-strengthens-governance-and-
   📝 Queued: fema-rbi-rbi-nbfc-governance-second-amen
@@ -128,14 +132,8 @@ Queuing Academy content...
   📝 Queued: fema-rbi-rbi-digital-payments-card-based
   📝 Queued: fema-rbi-callable-or-puttable-why-rbi-sh
   📝 Queued: fema-rbi-rbi-payment-banks-kyc-amendment
-  📝 Queued: reserve-bank-of-india-non-banking-financ
-  📝 Queued: reserve-bank-of-india-commercial-banks-g
-  📝 Queued: rbi-governance-amendment-directions-for-
-  📝 Queued: reserve-bank-of-india-all-india-financia
-  📝 Queued: rbi-monetary-penalty-on-consolidated-fin
-  📝 Queued: rbi-monetary-penalty-on-globe-fincap-lim
 
 ============================================================
-Done. 103 new items processed.
+Done. 101 new items processed.
 ============================================================
 
