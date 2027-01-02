@@ -1,14 +1,14 @@
 
 ============================================================
-RBI Monitor v2 — 01 Jan 2027 10:33 UTC
+RBI Monitor v2 — 02 Jan 2027 09:49 UTC
 ============================================================
 
 Fetching Google News RSS feeds...
-  ✅ Google News: RBI circular notification lender NBFC ba: 11 items
-  ✅ Google News: RBI directions banking regulation 2025 2: 49 items
+  ✅ Google News: RBI circular notification lender NBFC ba: 13 items
+  ✅ Google News: RBI directions banking regulation 2025 2: 52 items
   ✅ Google News: Reserve Bank India NPA recovery SARFAESI: 10 items
   ✅ Google News: RBI Fair Practices Code collections: 1 items
-  ✅ Google News: RBI NBFC directions penalty circular: 6 items
+  ✅ Google News: RBI NBFC directions penalty circular: 4 items
 
 Fetching aggregator RSS feeds...
   ⚠️  Taxmann — RBI Updates: syntax error: line 1, column 0
@@ -18,13 +18,13 @@ Fetching aggregator RSS feeds...
   ⚠️  Taxmann — NBFC: syntax error: line 1, column 0
 
 Running Claude web search for RBI updates...
-  ✅ Claude web search: 3 RBI items found
+  ✅ Claude web search: 5 RBI items found
 
-Total items fetched: 157
-New lender-relevant items (deduplicated): 112
+Total items fetched: 162
+New lender-relevant items (deduplicated): 115
 
 Running AI analysis...
-  ⚠️  AI analysis failed: Unterminated string starting at: line 79 column 29 (char 9895)
+  ⚠️  AI analysis failed: Unterminated string starting at: line 83 column 28 (char 9647)
 
 Sending notifications...
   ✅ Google Chat sent (HTTP 200)
@@ -33,9 +33,11 @@ Sending notifications...
 Queuing Academy content...
   📝 Queued: loan-app-fraud-surges-rbi-cancels-licenc
   📝 Queued: rbi-proposes-reducing-nbfc-branch-closur
-  📝 Queued: loan-recovery-calls-at-work-your-rights-
+  📝 Queued: new-rbi-rules-from-today-january-1-2027-
   📝 Queued: new-rbi-rules-from-jan-1-cyber-fraud-com
   📝 Queued: complaints-against-digital-loan-apps-thi
+  📝 Queued: 5-new-financial-rules-from-january-1-202
+  📝 Queued: recalling-2026-gold-loan-lenders-go-from
   📝 Queued: rbi-s-new-banking-rules-come-into-effect
   📝 Queued: rbi-banking-rules-2027-what-s-changing-f
   📝 Queued: rbi-cancels-licences-of-eight-nbfcs-over
@@ -43,58 +45,58 @@ Queuing Academy content...
   📝 Queued: rbi-updates-digital-banking-channel-guid
   📝 Queued: rbi-updates-digital-banking-channels-aut
   📝 Queued: rbi-notification-no-rbi-dor-2026-27-358-
-  📝 Queued: how-rbi-s-regulations-and-policies-resha
   📝 Queued: rbi-notifies-digital-banking-channels-au
-  📝 Queued: rbi-extends-directions-on-innovative-co-
+  📝 Queued: cyberattacks-on-banks-rbi-issues-digital
+  📝 Queued: how-rbi-s-regulations-and-policies-resha
+  📝 Queued: nbfcs-may-get-more-freedom-to-shut-branc
   📝 Queued: rbi-revises-digital-banking-authorisatio
   📝 Queued: rbi-notification-no-rbi-dor-2026-27-354-
-  📝 Queued: rbi-amends-digital-banking-directions-fo
   📝 Queued: rbi-amends-payments-banks-digital-bankin
   📝 Queued: rbi-notification-no-rbi-dor-2026-27-353-
   📝 Queued: rbi-notification-no-rbi-dor-2026-27-357-
   📝 Queued: rbi-revises-digital-banking-security-dir
-  📝 Queued: rbi-amends-banks-financial-services-dire
-  📝 Queued: rbi-notification-no-rbi-dor-2026-27-351-
-  📝 Queued: nbfcs-may-get-more-freedom-to-shut-branc
-  📝 Queued: rbi-notification-no-rbi-dor-2026-27-321-
-  📝 Queued: as-cyberattacks-go-up-rbi-issues-urgent-
+  📝 Queued: rbi-amends-digital-banking-directions-fo
   📝 Queued: rbi-updates-digital-banking-rules-brings
+  📝 Queued: rbi-amends-banks-financial-services-dire
+  📝 Queued: as-cyberattacks-go-up-rbi-issues-urgent-
+  📝 Queued: rbi-notification-no-rbi-dor-2026-27-351-
+  📝 Queued: rbi-notification-no-rbi-dor-2026-27-321-
+  📝 Queued: rbi-imposes-rs-65-lakh-penalty-on-four-k
   📝 Queued: bank-gold-loans-nearly-triple-to-rs-17-3
   📝 Queued: how-india-is-combating-illegal-digital-l
   📝 Queued: govt-blocks-674-fraudulent-loan-apps-3-2
   📝 Queued: rbi-invites-public-comments-on-draft-nbf
-  📝 Queued: centre-blocks-674-fraudulent-loan-apps-r
   📝 Queued: govt-blocks-674-fraud-digital-lending-ap
-  📝 Queued: rbi-notification-no-rbi-2026-27-350-fore
+  📝 Queued: centre-blocks-674-fraudulent-loan-apps-r
   📝 Queued: digital-lending-apps-rbi-s-new-loan-reco
+  📝 Queued: rbi-notification-no-rbi-2026-27-350-fore
   📝 Queued: govt-blocks-674-fraudulent-loan-apps-til
+  📝 Queued: govt-blocks-674-fraudulent-loan-apps-rbi
   📝 Queued: 674-fraudulent-loan-apps-blocked-but-com
   📝 Queued: digital-loan-fraud-complaints-more-than-
   📝 Queued: rbi-tightens-digital-banking-rules-after
-  📝 Queued: govt-blocks-674-fraudulent-loan-apps-rbi
-  📝 Queued: digital-lending-app-complaints-rise-to-8
-  📝 Queued: indian-govt-bans-674-fraudulent-loan-app
-  📝 Queued: rbi-updates-digital-banking-norms-with-f
-  📝 Queued: rbi-introduces-tougher-digital-banking-r
   📝 Queued: rbi-tightens-digital-banking-rules-as-cy
+  📝 Queued: 419-crore-lost-as-india-s-banking-cyber-
+  📝 Queued: indian-govt-bans-674-fraudulent-loan-app
+  📝 Queued: digital-lending-app-complaints-rise-to-8
+  📝 Queued: rbi-introduces-tougher-digital-banking-r
+  📝 Queued: rbi-updates-digital-banking-norms-with-f
   📝 Queued: indian-banks-report-cyber-incidents-when
-  📝 Queued: cyberattacks-on-indian-banks-more-than-d
+  📝 Queued: government-blocks-674-fraudulent-loan-ap
   📝 Queued: rbi-tightens-digital-fraud-rules-for-ind
   📝 Queued: sarfaesi-overtakes-ibc-as-banks-best-bad
-  📝 Queued: banks-turn-to-sarfaesi-as-ibc-recovery-r
   📝 Queued: banks-can-use-sarfaesi-act-for-reverse-m
   📝 Queued: will-banks-npas-rise-in-2027-as-farm-and
   📝 Queued: indian-banks-gross-npas-fall-to-1-5-key-
+  📝 Queued: ibc-loses-some-clout-sarfaesi-recovery-r
   📝 Queued: msme-borrower-loses-challenge-to-npa-sar
   📝 Queued: rbi-report-on-trend-and-progress-of-bank
-  📝 Queued: bank-of-india-serves-fresh-sarfaesi-noti
   📝 Queued: nbfc-gold-loan-bad-debt-ratio-nearly-dou
-  📝 Queued: manappuram-finance-puts-rs-357-6-crore-v
+  📝 Queued: sarfaesi-action-drt-withdrawal-not-preco
+  📝 Queued: bank-of-india-serves-fresh-sarfaesi-noti
   📝 Queued: 3-nbfcs-penalized-total-fine-rs12-lakh-h
   📝 Queued: rbi-slaps-37-10-lakh-penalty-on-4-cooper
-  📝 Queued: rbi-imposes-rs-65-lakh-penalty-on-four-k
   📝 Queued: rbi-imposes-65-lakh-penalty-on-4-coopera
-  📝 Queued: departmental-circular-cannot-override-st
   📝 Queued: fema-rbi-rbi-revises-digital-banking-sec
   📝 Queued: fema-rbi-rbi-amends-digital-banking-chan
   📝 Queued: fema-rbi-rbi-amends-payments-banks-digit
@@ -140,11 +142,12 @@ Queuing Academy content...
   📝 Queued: fema-rbi-rbi-issues-nine-draft-direction
   📝 Queued: fema-rbi-icici-bank-money2world-internat
   📝 Queued: fema-rbi-rbi-raises-standing-liquidity-f
-  📝 Queued: rbi-non-banking-financial-companies-bran
-  📝 Queued: monetary-penalties-on-cooperative-banks-
-  📝 Queued: ap-dir-series-circular-no-32-customer-se
+  📝 Queued: customer-service-by-authorised-persons-c
+  📝 Queued: rbi-imposes-monetary-penalty-on-wardha-d
+  📝 Queued: rbi-imposes-monetary-penalty-on-up-money
+  📝 Queued: rbi-imposes-monetary-penalty-on-the-bela
 
 ============================================================
-Done. 112 new items processed.
+Done. 115 new items processed.
 ============================================================
 
